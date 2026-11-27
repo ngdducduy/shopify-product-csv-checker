@@ -1,0 +1,4 @@
+Handle,Title,Option1 Name,Option1 Value,Variant SKU,Variant Price,Image Src
+demo-tee,Demo Tee,Size,S,DEMO-TEE-S,24.00,
+demo-tee,,Size,M,DEMO-TEE-S,,
+demo-tee,,,,,,https://example.com/demo-tee.jpg
