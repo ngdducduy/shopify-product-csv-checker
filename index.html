@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shopify Product CSV Checker</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="checker.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Shopify Product CSV Checker</h1>
+      <p>Find formatting problems, repeated SKUs and missing prices before importing products.</p>
+    </header>
+    <form id="checker">
+      <div class="fields">
+        <label>Product CSV <input id="csv" type="file" accept=".csv,text/csv" required></label>
+        <label>Import mode <select id="mode">
+          <option value="create">Create products</option>
+          <option value="update">Update products</option>
+        </select></label>
+      </div>
+      <div class="actions">
+        <button type="submit">Check CSV</button>
+        <button id="sample" type="button">Try sample</button>
+      </div>
+      <p class="note">Your file stays in this browser.</p>
+    </form>
+    <section id="results" hidden aria-labelledby="results-heading">
+      <h2 id="results-heading">Results</h2>
+      <p id="summary" role="status" aria-live="polite"></p>
+      <div id="issue-table" class="table-wrap" hidden>
+        <table>
+          <thead><tr><th scope="col">Line</th><th scope="col">Type</th><th scope="col">Details</th></tr></thead>
+          <tbody id="issues"></tbody>
+        </table>
+      </div>
+    </section>
+    <noscript>This checker needs JavaScript enabled.</noscript>
+  </main>
+</body>
+</html>
